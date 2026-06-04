@@ -39,7 +39,7 @@ In detail, the script performs the following steps:
 
 The script acts as an **orchestrator**, delegating the actual updates to several specialized sub-scripts:
 
-- **updateSpace**
+- **updateSpaces**
   - Filters events where the `Space` field matches the old value
   - Updates the fields `Space`, `SpaceDesc`, and `SpaceAbbrev` with the new standardized value
 
@@ -79,11 +79,28 @@ The script requires two parameters:
 
 ### Example
 
-``
-Example : 
 ```
 .\updateComplete.py .\Support\noiVenues.csv noi
 ```
+
+### Running on Windows (PowerShell)
+
+On Windows, use `python` explicitly instead of the `.\script` shebang syntax:
+
+```powershell
+python .\updateComplete.py .\Support\noiVenues.csv noi
+```
+
+If you haven't set up the virtual environment yet:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python .\updateComplete.py .\Support\noiVenues.csv noi
+```
+
+Make sure your `.env` file contains valid credentials (see `.env.example` for the required variables).
 
 ## createGeoMunicipality.py
 

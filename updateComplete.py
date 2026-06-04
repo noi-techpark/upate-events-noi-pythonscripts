@@ -17,9 +17,9 @@ OAUTH_CLIENT_ID = os.getenv("OAUTH_CLIENT_ID")
 OAUTH_CLIENT_SECRET = os.getenv("OAUTH_CLIENT_SECRET")
 
 
-SPACE_SCRIPT = "Support/update_spaces.py"
-ANCHOR_SCRIPT = "Support/update_anchorVenue.py"
-ENDDATE_SCRIPT = "Support/update_enddate.py"
+SPACE_SCRIPT = "Support/updateSpaces.py"
+ANCHOR_SCRIPT = "Support/updateAnchorVenue.py"
+ENDDATE_SCRIPT = "Support/updateEnddate.py"
 SEARCH_SCRIPT = "Support/search.py"
 
 # Obtaining the OAuth2 token
